@@ -2,5 +2,6 @@
   "baseFontSize": 19,
   "baseFontSizeAction": true,
   "cssTheme": "Minimal",
-  "accentColor": "#c6e2ff"
+  "accentColor": "#c6e2ff",
+  "showRibbon": true
 }
